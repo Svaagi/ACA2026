@@ -1,0 +1,57 @@
+.detail {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.detail-body {
+  margin-top: 16px;
+}
+
+.detail-image {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.detail-title {
+  margin: 16px 0 8px;
+  font-size: 28px;
+}
+
+.detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.detail-meta {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0;
+  margin: 0 0 16px;
+  color: #555;
+}
+
+.detail-description {
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.detail-section {
+  margin-bottom: 24px;
+}
+
+.detail-section h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.ingredient-list,
+.instruction-list {
+  padding-left: 20px;
+  line-height: 1.8;
+}

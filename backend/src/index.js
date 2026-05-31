@@ -2,9 +2,12 @@ const express = require("express");
 const cors = require("cors");
 const recipeRoutes = require("./routes/recipe");
 const ingredientRoutes = require("./routes/ingredient");
+const seedDatabase = require("./seed");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+
+seedDatabase();
 
 app.use(cors());
 app.use(express.json());
